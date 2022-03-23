@@ -1,0 +1,18 @@
+Welcome to the 5g-rc-car wiki!
+
+# Mosquitto on ubuntu server
+```shell
+$ sudo apt-get update
+$ sudo apt-get install mosquitto mosquitto-clients
+$ sudo nano /etc/mosquitto/conf.d/default.conf
+$ sudo systemctl restart mosquitto
+```
+`/etc/conf.d/defaultconf`
+allow_anonymous false
+password_file /etc/mosquitto/passwd
+#listener 1883 0.0.0.0
+# websockets
+listener 9083 0.0.0.0
+protocol websockets
+
+# 
