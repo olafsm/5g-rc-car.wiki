@@ -9,10 +9,15 @@ $ sudo systemctl restart mosquitto
 ```
 `/etc/conf.d/defaultconf`
 allow_anonymous false
+
 password_file /etc/mosquitto/passwd
+
 #listener 1883 0.0.0.0
-# websockets
+
+#websockets
+
 listener 9083 0.0.0.0
+
 protocol websockets
 
 # 
