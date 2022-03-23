@@ -1,6 +1,6 @@
 Welcome to the 5g-rc-car wiki!
 
-#  Mosquitto on ubuntu server
+#  Setup & install
 ```shell
 $ sudo apt-get update
 $ sudo apt-get install mosquitto mosquitto-clients
