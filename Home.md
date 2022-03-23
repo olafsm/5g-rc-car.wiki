@@ -1,6 +1,6 @@
 Welcome to the 5g-rc-car wiki!
 
-# Mosquitto on ubuntu server
+#  Mosquitto on ubuntu server
 ```shell
 $ sudo apt-get update
 $ sudo apt-get install mosquitto mosquitto-clients
@@ -19,4 +19,10 @@ password_file /etc/mosquitto/passwd
 listener 9083 0.0.0.0
 protocol websockets
 ```
-# 
+# 5g-modem start
+```shell
+$ cd Desktop/5g/Goonline
+$ sudo ./simcom-cm
+```
+
+# PC Client start
